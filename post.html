@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Item</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-animation"></div>
+
+<header>
+  <h1 class="logo">Post Item</h1>
+  <nav>
+    <a href="index.html">← Back</a>
+  </nav>
+</header>
+
+<section class="form-section">
+  <form id="itemForm" class="color-form">
+
+    <h2>Submit Details</h2>
+
+    <select id="type" required>
+      <option value="">Select Type</option>
+      <option value="Lost">Lost</option>
+      <option value="Found">Found</option>
+    </select>
+
+    <input type="text" id="name" placeholder="Item Name" required>
+    <textarea id="description" placeholder="Description" required></textarea>
+    <input type="text" id="location" placeholder="Location" required>
+    <input type="date" id="date" required>
+    <input type="file" id="image" accept="image/*">
+
+    <button type="submit">Submit Item 🚀</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
